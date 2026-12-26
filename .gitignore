@@ -1,0 +1,29 @@
+
+# Python virtual environments
+.venv/
+.venv-model/
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# Frontend dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+
+# Dataset files
+*.csv
+
+# Logs
+*.log
