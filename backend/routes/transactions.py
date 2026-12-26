@@ -1,5 +1,6 @@
 import sys
 from pathlib import Path
+import logging
 
 from fastapi import APIRouter,HTTPException
 
@@ -37,8 +38,6 @@ def predict_fraud(transaction: TransactionInput):
         # Step 3: Return prediction
         return result
 
-    except Exception as e:
-        raise HTTPException(
-            status_code=500,
-            detail=f"Prediction failed: {str(e)}"
-        )
+    except Exception:
+        logging.exception("Prediction failed")
+        raise HTTPException(status_code=500, detail="Prediction failed")
