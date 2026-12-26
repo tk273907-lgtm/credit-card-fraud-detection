@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Loader2, AlertCircle, ScanSearch } from "lucide-react";
 import { FIELD_OPTIONS, FIELD_META } from "../constants.js";
 
-const MAX_AMOUNT = 10000000;
+const MAX_AMOUNT = 1000000;
 
 function Field({ id, error, children }) {
   const meta = FIELD_META[id];

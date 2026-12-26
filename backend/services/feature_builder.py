@@ -43,20 +43,10 @@ def build_model_features(transaction: TransactionInput) -> dict:
 
 
 def get_merchant_risk(category: str) -> float:
-
     risk_scores = {
-        "Crypto Exchange": 0.85,
-        "Gift Cards": 0.80,
-        "Gaming": 0.65,
-        "Electronics": 0.55,
-        "Travel": 0.50,
-        "Online Retail": 0.45,
-        "Fuel": 0.30,
-        "Restaurants": 0.20,
-        "Groceries": 0.15,
-        "Healthcare": 0.15,
-        "Streaming": 0.20,
-        "Utilities": 0.10
+        "Crypto Exchange": 73.9, "Gift Cards": 67.1, "Gaming": 58.0,
+        "Electronics": 51.2, "Streaming": 35.5, "Healthcare": 34.8,
+        "Travel": 34.6, "Utilities": 34.1, "Online Retail": 34.0,
+        "Groceries": 33.9, "Fuel": 33.9, "Restaurants": 33.5,
     }
-
-    return risk_scores.get(category, 0.30)
+    return risk_scores.get(category, 38.2)
